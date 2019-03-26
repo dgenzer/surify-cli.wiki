@@ -1,5 +1,3 @@
-# Examples
-
 ## Handling output from [armbues/ioc-parser](https://github.com/armbues/ioc_parser)
 
 1. Get some reports from [CyberMonitor/APT_CyberCriminal_Campagin_Collections](https://github.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections)
